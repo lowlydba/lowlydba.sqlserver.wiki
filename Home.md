@@ -1,4 +1,4 @@
-Welcome to the lowlydba.sqlserver wiki! This is very much under construction 🚧 .
+Welcome to the lowlydba.sqlserver wiki! This is very much under construction 🚧
 
 ## Module Output Guidelines
 
